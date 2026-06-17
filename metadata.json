@@ -1,0 +1,6 @@
+{
+  "name": "Teachable 8-Bit Runner",
+  "description": "8-bit platformer game inspired by Google Offline Runner, controlled using Teachable Machine and webcam output.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
